@@ -1,0 +1,139 @@
+.sales-report-container {
+    padding: 20px;
+}
+
+.sales-report-filters {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.sales-report-filters label {
+    font-weight: bold;
+    margin-right: 5px;
+}
+
+.sales-report-filters input,
+.sales-report-filters button {
+    padding: 5px 10px;
+    font-size: 14px;
+}
+
+.sales-report-orders {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.sales-report-order-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 15px;
+    background-color: #f9f9f9;
+    flex-wrap: wrap;
+}
+
+.sales-report-order-item img {
+    width: 40px;
+    height: 40px;
+}
+
+.sales-report-order-food {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.sales-report-order-name {
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.sales-report-order-address p,
+.sales-report-order-phone,
+.sales-report-date {
+    font-size: 14px;
+    margin: 2px 0;
+}
+
+.sales-report-summary {
+    margin-top: 30px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+    border-top: 1px solid #ccc;
+    padding-top: 10px;
+}
+
+.sales-report-no-data {
+    font-size: 16px;
+    color: #888;
+    text-align: center;
+}
+
+/* Print Styles */
+@media print {
+    body * {
+        visibility: hidden;
+    }
+
+    .sales-report-container,
+    .sales-report-container * {
+        visibility: visible;
+    }
+
+    .sales-report-container {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        background: white;
+    }
+
+    .sales-report-filters {
+        display: none;
+    }
+
+    .sales-report-summary {
+        border-top: none;
+        margin-top: 20px;
+        font-size: 20px;
+    }
+}
+
+/* Table Styles */
+.sales-report-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.sales-report-table th,
+.sales-report-table td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: left;
+    font-size: 14px;
+}
+
+.sales-report-table th {
+    background-color: #f2f2f2;
+    font-weight: bold;
+}
+
+@media print {
+
+    .sales-report-table th,
+    .sales-report-table td {
+        font-size: 12px;
+        padding: 6px;
+    }
+
+    .sales-report-summary {
+        margin-top: 15px;
+        font-size: 16px;
+    }
+}
